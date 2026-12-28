@@ -90,6 +90,12 @@
             "pages": [
               "mcp-server"
             ]
+          },
+          {
+            "group": "How-to guides",
+            "pages": [
+              "export-linkedin-connections"
+            ]
           }
         ]
       },

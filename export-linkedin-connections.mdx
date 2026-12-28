@@ -1,0 +1,86 @@
+---
+title: "Export your LinkedIn connections"
+description: "Request your LinkedIn data archive and download a list of your 1st-degree connections."
+---
+
+LinkedIn lets you download a copy of your data, including a list of your 1st-degree connections. You request an archive, wait for an email, then download the file.
+
+<Info>
+  Use a personal computer. LinkedIn doesn't support this download on mobile.
+</Info>
+
+## Request your archive
+
+<Steps>
+  <Step title="Open the download page">
+    Sign in to LinkedIn, then go to [Download my data](https://www.linkedin.com/mypreferences/d/download-my-data).
+
+    You can also get there from LinkedIn: click **Me → Settings & Privacy → Data privacy**, then click **Download your data**.
+  </Step>
+  <Step title="Choose what to download">
+    Select the larger data archive, which includes your connections.
+  </Step>
+  <Step title="Request the archive">
+    Click **Request archive**. LinkedIn may ask for your password.
+  </Step>
+  <Step title="Confirm that your request is pending">
+    The page now shows **Request pending**. You can close it, because LinkedIn emails you when the download is ready.
+
+    <Frame>
+      <img src="/images/linkedin-export-request-pending.png" alt="LinkedIn's Download my data page after a request, showing a Request pending button and a note that LinkedIn will send an email when the download is ready" />
+    </Frame>
+  </Step>
+</Steps>
+
+## Download your connections
+
+<Steps>
+  <Step title="Wait for the email">
+    LinkedIn says the larger archive takes up to 24 hours. Check your spam folder if you don't see the email.
+  </Step>
+  <Step title="Download the archive">
+    Follow the link in the email and download the archive.
+
+    <Warning>
+      The download is available for 72 hours. After that, you need to request a new archive.
+    </Warning>
+  </Step>
+  <Step title="Find your connections">
+    Unzip the archive and open `Connections.csv`.
+  </Step>
+</Steps>
+
+## What the export includes
+
+LinkedIn changed this export on December 20, 2026.
+
+| Field | Included |
+| --- | --- |
+| First and last name | Yes |
+| LinkedIn profile URL | Yes |
+| Connection date | Yes |
+| Email address | No, removed December 20, 2026 |
+| Current company | No, removed December 20, 2026 |
+| Job title | No, removed December 20, 2026 |
+
+If you downloaded an archive before that date, keep it. A new export won't include the removed fields.
+
+<Note>
+  The archive contains personal data about you and your connections. Store it somewhere private.
+</Note>
+
+## Troubleshooting
+
+<AccordionGroup>
+  <Accordion title="The archive doesn't include Connections.csv">
+    Return to [Download my data](https://www.linkedin.com/mypreferences/d/download-my-data) and click **Request new archive**. Make sure you select the larger archive.
+  </Accordion>
+  <Accordion title="Names look garbled in my spreadsheet app">
+    LinkedIn notes that CSV files don't support some character sets, such as Chinese, Japanese, and Hebrew. Try importing the file as UTF-8 instead of opening it directly.
+  </Accordion>
+  <Accordion title="Someone is missing from the list">
+    The export only covers 1st-degree connections. It doesn't include followers or pending invitations.
+  </Accordion>
+</AccordionGroup>
+
+For more details, see LinkedIn's help pages on [exporting connections](https://www.linkedin.com/help/linkedin/answer/a566336) and [downloading your data](https://www.linkedin.com/help/linkedin/answer/a1339364).
